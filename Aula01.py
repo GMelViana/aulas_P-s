@@ -4,9 +4,9 @@ import streamlit as st  ##configuracao da pagina
 
 ##configurando a pagina
 st.set_page_config(
-    page_title = 'Aula 01 Streamlit',
-    page_icon = ':fire:'
-    layout = 'wide'
+    page_title='Aula 01 Streamlit',
+    page_icon=':fire:',
+    layout='wide'
 )
 
 ##titulo da pagina
@@ -25,6 +25,4 @@ st.write(r'\n')     #pular uma linha
 
 
 st.markdown('A linguagem de marcacao de Markdown é otima para estilzar textos, criar tabelas, colocar imagens,')
-
-st.markdown('')
 
